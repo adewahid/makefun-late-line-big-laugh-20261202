@@ -6,6 +6,8 @@
 
 A tiny Node program that writes one straight-faced excuse for being late to work: my shadow clocked in at nine, and I have spent the morning proving I am the original.
 
+Most entries in this field reach for the same two crutches — a broken alarm clock or a traffic jam — and both have been told a thousand times. This line sidesteps that crowded lane entirely: instead of blaming a device or a road, it blames a body part that has quietly outworked its owner. The absurdity is that the shadow is the responsible employee, which flips the usual excuse on its head.
+
 ## Run it
 
 ```sh

@@ -1,3 +1,9 @@
+// The joke leans on a second self: the shadow is the punctual double
+// who made it to the office on time, leaving the real person stuck in
+// a bureaucratic identity check against their own silhouette. The
+// program itself is deliberately boring — it just writes the line to
+// /output/entry.txt — so the humor carries the whole entry.
+//
 // Late Line, Big Laugh — one funny excuse for being late to work.
 //
 // The entry is a single straight-faced line: the narrator's shadow
